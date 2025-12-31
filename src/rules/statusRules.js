@@ -1,0 +1,1 @@
+module.exports = ['Applied','Interview','Offer','Rejected'];
