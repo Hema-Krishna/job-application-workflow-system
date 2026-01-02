@@ -1,11 +1,17 @@
 const mongoose = require("mongoose");
 
-const schema = new mongoose.Schema({
+const applicationSchema = new mongoose.Schema({
   company: String,
   role: String,
-  status: { type: String, default: "Applied" },
-  appliedDate: { type: Date, default: Date.now },
-  notes: String
+  status: {
+    type: String,
+    default: "Applied"
+  },
+  notes: String,
+  appliedDate: {
+    type: Date,
+    default: Date.now
+  }
 });
 
-module.exports = mongoose.model("Application", schema);
+module.exports = mongoose.model("Application", applicationSchema);
